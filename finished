@@ -1,0 +1,1504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Atif Rashid – Medical Negligence & Legal Fee Dispute Story</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --bg: #0b1020;
+      --bg-alt: #151b30;
+      --card: #1f2740;
+      --accent: #ffb30f;
+      --accent-soft: rgba(255,179,15,0.14);
+      --text: #f4f6ff;
+      --muted: #b6bedc;
+      --danger: #ff5a5f;
+      --border-subtle: rgba(255,255,255,0.08);
+      --radius-lg: 18px;
+      --radius-pill: 999px;
+      --shadow-soft: 0 18px 45px rgba(0,0,0,0.4);
+      --shadow-subtle: 0 8px 25px rgba(0,0,0,0.35);
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: radial-gradient(circle at top, #1a2340 0, #050814 55%, #020308 100%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 16px 60px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(18px);
+      background: linear-gradient(
+        to bottom,
+        rgba(5,7,18,0.95),
+        rgba(5,7,18,0.78),
+        transparent
+      );
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      margin: -24px -16px 24px;
+      padding: 10px 18px 8px;
+    }
+
+    .nav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 20%, #ffe08a 0, #ffb30f 40%, #ff5a5f 100%);
+      box-shadow: 0 0 0 1px rgba(0,0,0,0.6), 0 10px 25px rgba(0,0,0,0.6);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 800;
+      color: #1b1200;
+    }
+
+    .brand-text-main {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .brand-text-sub {
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+
+    .nav-links a {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.08);
+      color: var(--muted);
+      transition: all 0.16s ease;
+      background: rgba(5,7,18,0.2);
+    }
+
+    .nav-links a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: rgba(255,179,15,0.08);
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.4fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    @media (max-width: 860px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .hero-left {
+      background: radial-gradient(circle at top left, #26355c 0, #10172d 34%, #070b16 100%);
+      border-radius: 24px;
+      padding: 22px 22px 20px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(255,255,255,0.08);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(0,0,0,0.55);
+      border-radius: var(--radius-pill);
+      padding: 4px 11px 4px 5px;
+      border: 1px solid rgba(255,255,255,0.14);
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .hero-pill-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 30%, #fff 0, #ffb30f 40%, #ff5a5f 100%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 800;
+      color: #1a1200;
+    }
+
+    .hero-title {
+      font-size: clamp(26px, 4.1vw, 34px);
+      line-height: 1.15;
+      margin-bottom: 10px;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-title span {
+      color: var(--accent);
+    }
+
+    .hero-subtitle {
+      font-size: 14px;
+      color: var(--muted);
+      max-width: 560px;
+      margin-bottom: 14px;
+    }
+
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .hero-chip {
+      border-radius: 14px;
+      padding: 8px 10px;
+      font-size: 11px;
+      background: rgba(5,7,18,0.7);
+      border: 1px solid rgba(255,255,255,0.10);
+      color: var(--muted);
+    }
+
+    .hero-chip strong {
+      display: block;
+      font-size: 12px;
+      color: var(--accent);
+      margin-bottom: 2px;
+    }
+
+    .hero-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .hero-meta-tag {
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(3,4,12,0.55);
+    }
+
+    .hero-right {
+      background: radial-gradient(circle at top, #1d2847 0, #090d19 60%, #050712 100%);
+      border-radius: 24px;
+      padding: 16px 16px 14px;
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .photo-strip-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .photo-strip-label span {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .photo-strip {
+      border-radius: 16px;
+      border: 1px dashed rgba(255,255,255,0.22);
+      padding: 16px 14px;
+      background: repeating-linear-gradient(
+        135deg,
+        rgba(15,23,42,0.82) 0,
+        rgba(15,23,42,0.82) 16px,
+        rgba(0,0,0,0.85) 16px,
+        rgba(0,0,0,0.85) 32px
+      );
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .photo-placeholder {
+      height: 160px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.28);
+      background: radial-gradient(circle at 20% 15%, #ffffff 0, #e5e7eb 12%, #111827 50%, #020617 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .photo-placeholder-inner {
+      max-width: 80%;
+    }
+
+    .photo-placeholder-title {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+      color: #020617;
+    }
+
+    .photo-placeholder-sub {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #020617;
+    }
+
+    .photo-bottom {
+      margin-top: 10px;
+      font-size: 11px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .photo-tag {
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(15,23,42,0.9);
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+      font-size: 10px;
+    }
+
+    .badge-pill {
+      padding: 3px 7px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.15);
+      background: rgba(7,10,24,0.9);
+      color: var(--muted);
+    }
+
+    .sections-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.4fr);
+      gap: 20px;
+    }
+
+    @media (max-width: 980px) {
+      .sections-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    section {
+      border-radius: var(--radius-lg);
+      background: var(--bg-alt);
+      border: 1px solid var(--border-subtle);
+      padding: 18px 18px 16px;
+      box-shadow: var(--shadow-subtle);
+    }
+
+    h2.section-title {
+      font-size: 18px;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2.section-title span {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+    }
+
+    .section-kicker {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    p {
+      font-size: 13px;
+      color: #e4e8ff;
+      margin-bottom: 8px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlight-box {
+      margin-top: 8px;
+      padding: 10px 11px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: radial-gradient(circle at top left, rgba(255,179,15,0.15), rgba(15,23,42,0.96));
+      font-size: 12px;
+    }
+
+    .highlight-box strong {
+      color: var(--accent);
+    }
+
+    .fact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px,1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .fact-card {
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(9,11,26,0.96);
+      padding: 10px 11px;
+      font-size: 12px;
+    }
+
+    .fact-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .fact-value {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .fact-value span {
+      color: var(--accent);
+    }
+
+    .danger-text {
+      color: var(--danger);
+      font-weight: 600;
+    }
+
+    .list {
+      margin: 6px 0 0 0;
+      padding-left: 16px;
+      font-size: 13px;
+      color: #dde1ff;
+    }
+
+    .list li {
+      margin-bottom: 4px;
+    }
+
+    .list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .tagline-strip {
+      margin-top: 6px;
+      padding: 8px 10px;
+      border-radius: 14px;
+      background: rgba(5,7,18,0.9);
+      border: 1px dashed rgba(255,255,255,0.18);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .tagline-strip strong {
+      color: var(--accent);
+    }
+
+    .timeline {
+      margin-top: 8px;
+      border-left: 2px solid rgba(148,163,184,0.4);
+      padding-left: 13px;
+    }
+
+    .timeline-item {
+      margin-bottom: 10px;
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -14px;
+      top: 2px;
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 0 0 3px rgba(255,179,15,0.18);
+    }
+
+    .timeline-date {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      margin-bottom: 1px;
+    }
+
+    .timeline-title {
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .timeline-text {
+      font-size: 12px;
+      color: #d2d7ff;
+    }
+
+    .table-wrapper {
+      margin-top: 8px;
+      border-radius: 14px;
+      border: 1px solid rgba(148,163,184,0.5);
+      overflow: hidden;
+      background: rgba(15,23,42,0.96);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+
+    thead {
+      background: rgba(15,23,42,0.96);
+    }
+
+    th, td {
+      padding: 7px 8px;
+      border-bottom: 1px solid rgba(148,163,184,0.35);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 11px;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody tr.highlight-row {
+      background: rgba(251,191,36,0.10);
+    }
+
+    .badge-bubble {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 6px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.18);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .badge-bubble-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .footnote {
+      margin-top: 10px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .footnote strong {
+      color: var(--accent);
+    }
+
+    footer {
+      margin-top: 16px;
+      font-size: 11px;
+      color: var(--muted);
+      text-align: center;
+      padding-top: 10px;
+      border-top: 1px solid rgba(148,163,184,0.4);
+    }
+
+    footer span {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    @media (max-width: 640px) {
+      .hero-right {
+        order: -1;
+      }
+      header {
+        position: static;
+        margin-bottom: 10px;
+      }
+      .page {
+        padding-top: 8px;
+      }
+    }
+
+    .emphasis {
+      font-weight: 600;
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="nav-inner">
+        <div class="brand">
+          <div class="brand-badge">AR</div>
+          <div>
+            <div class="brand-text-main">Rashid v. McKiggan&nbsp;Hebert</div>
+            <div class="brand-text-sub">Fee Dispute • Case Story</div>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="#overview">Overview</a>
+          <a href="#story">Story</a>
+          <a href="#settlement">Settlement</a>
+          <a href="#fees">Fee Dispute</a>
+          <a href="#violations">Violations</a>
+          <a href="#nov3">Nov 3 Incident</a>
+          <a href="#rights">Your Rights</a>
+          <a href="#ns-trust">NS Trust Law</a>
+          <a href="#canada-fees">Fee Cases</a>
+          <a href="#strategy">Strategy</a>
+          <a href="#timeline">Timeline</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="overview">
+        <div class="hero-left">
+          <div class="hero-pill">
+            <div class="hero-pill-dot">⚖️</div>
+            My story as a medical negligence survivor & legal fee challenger
+          </div>
+          <h1 class="hero-title">
+            From <span>amputation</span> to a $1.15M settlement – and a fight for a <span>fair legal fee</span>.
+          </h1>
+          <p class="hero-subtitle">
+            I’m Atif Rashid, CPA, MBA. After losing my right leg to a delayed cancer diagnosis, I spent nearly a decade
+            fighting for justice. When my case finally settled, a new battle began – not with the doctors, but with my own lawyer’s bill.
+          </p>
+
+          <div class="hero-highlights">
+            <div class="hero-chip">
+              <strong>9-year legal journey</strong>
+              Retained counsel in 2016; settlement reached in 2025 after discovery, expert evidence, and trial prep.
+            </div>
+            <div class="hero-chip">
+              <strong>$1,150,000 settlement</strong>
+              Global settlement for medical negligence related to delayed diagnosis and amputation.
+            </div>
+            <div class="hero-chip">
+              <strong>No written retainer</strong>
+              No signed contingency agreement, no clear fee percentage, and no bills for nine years.
+            </div>
+          </div>
+
+          <div class="hero-meta-row">
+            <div class="hero-meta-tag">Client: Atif Rashid, Ottawa, ON</div>
+            <div class="hero-meta-tag">Firm: McKiggan Hebert LLP (Halifax, NS)</div>
+            <div class="hero-meta-tag">Lawyer: John&nbsp;A.&nbsp;McKiggan, K.C.</div>
+          </div>
+        </div>
+
+        <aside class="hero-right">
+          <div class="photo-strip-label">
+            <span>Photo Strip</span>
+            <div>Drop-in area for a real image</div>
+          </div>
+          <div class="photo-strip">
+            <div class="photo-placeholder">
+              <div class="photo-placeholder-inner">
+                <div class="photo-placeholder-title">
+                  PLACEHOLDER – ADD IMAGE HERE
+                </div>
+                <div class="photo-placeholder-sub">
+                  Atif &amp; legal team / family
+                </div>
+              </div>
+            </div>
+            <div class="photo-bottom">
+              <div>
+                <div class="photo-tag">Recommended size: 1600 × 600 px (landscape)</div>
+                <div class="badge-row">
+                  <div class="badge-pill">Use this strip on your actual site</div>
+                  <div class="badge-pill">Replace background with your real photo</div>
+                </div>
+              </div>
+              <div>
+                <div style="font-size:11px; text-align:right;">
+                  This space is reserved for <strong>your</strong> image upload.
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- MAIN GRID -->
+      <div class="sections-grid">
+        <!-- LEFT COLUMN -->
+        <div>
+          <!-- Story of Trust & Betrayal -->
+          <section id="story">
+            <div class="section-kicker">Narrative</div>
+            <h2 class="section-title">
+              A Story of Trust, Betrayal & the Fight to Restore My Dignity
+              <span>Story</span>
+            </h2>
+            <p>
+              I never imagined that losing my leg would be only the beginning of my suffering. The day the doctors failed me –
+              through negligence and carelessness disguised as care – my world collapsed. The physical pain was unbearable, but
+              the deeper wound was betrayal. I trusted the healthcare system with my life, and instead I was left disabled,
+              traumatized, and fighting every day to exist inside a body that felt foreign and incomplete.
+            </p>
+            <p>
+              I was drowning mentally, shattered physically, and terrified of a future stolen from me. That was when John
+              entered my life. At a time when I had nowhere else to turn, he spoke with conviction and certainty that the legal
+              system could give me back what the medical system had taken away. His words became a lifeline – the only channel
+              I had to reclaim my dignity, my truth, and my sense of justice. I needed to believe him, and I did.
+            </p>
+            <p>
+              For nine long years, I placed my trust in him. I gave him my story, my vulnerability, my fear, my hope – everything.
+              But what I didn’t know was that the real betrayal was still waiting for me.
+            </p>
+            <p>
+              For nine years, John avoided every conversation about his fee, my obligations, disbursements, HST – anything to do
+              with money. He never disclosed a percentage, never gave me a retainer, never told me how he would be paid. Then we
+              finally reached a settlement of $1,150,000… and that is when he vanished.
+            </p>
+            <p>
+              For four weeks after settlement he ghosted me. When he reappeared, it wasn’t with empathy or clarity. It was with
+              a single number: roughly $626,000 – the amount he expected me to accept without question, explanation, or dignity.
+              He had already decided his own fee, never discussed, never agreed, never signed. When I questioned it, he
+              gaslighted me. He called it a good deal. He implied I should be grateful. He pressured me for weeks to take the
+              money as if my trauma, my suffering, my rights, and my intelligence were inconveniences.
+            </p>
+            <p>
+              The same strength I needed to survive my amputation came back in that moment. I refused to be silent, refused to
+              be passive, refused to be treated like a broken man. The legal framework he once promised me is now the path I’m
+              using to reclaim my dignity and hold everyone who harmed me accountable – including him.
+            </p>
+            <div class="highlight-box">
+              <strong>My dignity is not for sale.</strong> My trauma is not a discount. This is not the end of my story – it is
+              the beginning of me finally taking it back.
+            </div>
+          </section>
+
+          <!-- Case Story / Background -->
+          <section>
+            <div class="section-kicker">Case background</div>
+            <h2 class="section-title">
+              Medical Negligence & Life Impact
+              <span>Impact</span>
+            </h2>
+            <p>
+              My case began with a simple truth: my cancer diagnosis was delayed. That delay allowed a tumour in my right leg
+              to grow so large that amputation was presented as the only option. Later test results showed the tumour was not
+              what my doctors first believed – but by then, my leg was gone.
+            </p>
+            <p>
+              The loss of my leg reshaped every part of my life: walking with prosthetics, repeated falls, chronic pain,
+              discrimination as a person with a disability, and the mental health damage of being forced to rebuild my identity
+              from the ground up.
+            </p>
+            <div class="highlight-box">
+              <strong>Why I hired a lawyer:</strong> I trusted the legal system to restore a measure of dignity and security
+              after medical negligence had changed my life forever. The fee dispute arose when I realized that the same
+              vulnerability that led me to hire a lawyer was being used against me at the very end.
+            </div>
+          </section>
+
+          <!-- Settlement -->
+          <section id="settlement">
+            <div class="section-kicker">Settlement result</div>
+            <h2 class="section-title">
+              The $1,150,000 Settlement
+              <span>Numbers</span>
+            </h2>
+            <p>
+              After almost a decade of litigation – discoveries, expert reports, case management, and trial preparation – the
+              case settled for an all-inclusive amount of <strong>$1,150,000</strong>. The settlement included:
+            </p>
+            <ul class="list">
+              <li>Global dismissal of claims against the primary defendant doctor.</li>
+              <li>Separate dismissal of the claim against another doctor without payment.</li>
+              <li>Agreement that subrogation claims (Canada Life and NS Health) would be negotiated and paid out of the settlement.</li>
+            </ul>
+
+            <div class="fact-grid">
+              <div class="fact-card">
+                <div class="fact-label">Total claim originally advanced</div>
+                <div class="fact-value">$3,833,637 <span>(100%)</span></div>
+              </div>
+              <div class="fact-card">
+                <div class="fact-label">Settlement achieved</div>
+                <div class="fact-value">$1,150,000 <span>(~30% of claim)</span></div>
+              </div>
+              <div class="fact-card">
+                <div class="fact-label">Subrogation claims (original)</div>
+                <div class="fact-value">
+                  Canada Life: $113,216<br>
+                  NS Health: $41,079
+                </div>
+              </div>
+              <div class="fact-card">
+                <div class="fact-label">Subrogation negotiated</div>
+                <div class="fact-value">
+                  Canada Life: $33,953.57<br>
+                  NS Health: $10,630.04
+                </div>
+              </div>
+            </div>
+
+            <div class="tagline-strip">
+              <strong>Important distinction:</strong> I agreed to the settlement amount of $1,150,000. I did <em>not</em> agree
+              in advance to how my lawyer would divide, deduct, or invoice that amount.
+            </div>
+          </section>
+
+          <!-- Fee Dispute -->
+          <section id="fees">
+            <div class="section-kicker">Fee dispute</div>
+            <h2 class="section-title">
+              What Went Wrong with the Lawyer’s Bill
+              <span>Fee Dispute</span>
+            </h2>
+            <p>
+              When the settlement was reached, there was still no written retainer, no clear fee percentage, and no explanation
+              of how much I would actually receive. For nine years:
+            </p>
+            <ul class="list">
+              <li>No contingency agreement was signed.</li>
+              <li>No fee percentage, HST, or disbursement policy was given in writing.</li>
+              <li>No bills were issued.</li>
+            </ul>
+
+            <p>After the settlement:</p>
+            <ul class="list">
+              <li>I was told by email that <strong>$626,348.21</strong> would be transferred to me, with “billing documents to follow.”</li>
+              <li>Only then did I learn the firm intended to take about <strong>32% + HST</strong> <em>plus</em> roughly <strong>$68,742</strong> in disbursements, also with HST.</li>
+              <li>The trust ledger showed only <strong>$1,125,000</strong> received instead of the full <strong>$1,150,000</strong>, leaving a <span class="danger-text">$25,000 discrepancy</span> to explain.</li>
+            </ul>
+
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Scenario</th>
+                    <th>Lawyer’s Fee</th>
+                    <th>Disbursements</th>
+                    <th>Subrogation</th>
+                    <th>Approx. Net to Client</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>What I was first pushed to accept</td>
+                    <td>~32% + HST</td>
+                    <td>~$68,742 + HST (charged to client)</td>
+                    <td>Canada Life &amp; NS Health</td>
+                    <td>≈ $626,000</td>
+                  </tr>
+                  <tr class="highlight-row">
+                    <td><strong>My proposed fair resolution</strong></td>
+                    <td><strong>10% (incl. HST)</strong></td>
+                    <td><strong>Absorbed by firm</strong></td>
+                    <td>Canada Life &amp; NS Health</td>
+                    <td><strong>≈ $990,416</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="badge-bubble">
+              <span class="badge-bubble-dot"></span>
+              No written retainer → courts often reduce percentage in taxation.
+            </div>
+          </section>
+
+          <!-- Proposed Resolution -->
+          <section>
+            <div class="section-kicker">My position</div>
+            <h2 class="section-title">
+              What I’m Asking For
+              <span>Resolution</span>
+            </h2>
+            <p>
+              I am not trying to erase my lawyer’s work. I am asking for a fee that is fair, transparent, and consistent with
+              legal and ethical standards – especially in a case where no written contingency agreement exists.
+            </p>
+
+            <div class="two-col">
+              <div class="highlight-box">
+                <strong>My proposal to the firm:</strong>
+                <ul class="list">
+                  <li>Final legal fee of <strong>10% of the settlement, inclusive of HST</strong> (about $115,000).</li>
+                  <li>The firm absorbs its own disbursements (~$68,742).</li>
+                  <li>Subrogation repayments to Canada Life and NS Health are paid as negotiated.</li>
+                </ul>
+              </div>
+
+              <div class="highlight-box">
+                <strong>If they refuse this fair offer:</strong>
+                <ul class="list">
+                  <li>Proceed with <strong>taxation of the lawyer’s account</strong> at the Supreme Court of Nova Scotia.</li>
+                  <li>File a <strong>professional conduct complaint</strong> with the Nova Scotia Barristers’ Society.</li>
+                  <li>Ask regulators to review: lack of retainer, fee disclosure, trust handling, and communication.</li>
+                </ul>
+              </div>
+            </div>
+
+            <p class="footnote">
+              <strong>Principle:</strong> Where there is no written retainer, any ambiguity or uncertainty about fees should
+              benefit the client, not the lawyer – especially when the client is disabled, grieving, and reliant on the
+              lawyer’s honesty.
+            </p>
+          </section>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div>
+          <!-- Violations Grid -->
+          <section id="violations">
+            <div class="section-kicker">Misconduct at a glance</div>
+            <h2 class="section-title">
+              The Grid – Key Violations, Evidence & Why They Matter
+              <span>Evidence</span>
+            </h2>
+            <p>
+              This grid summarizes the main ways my lawyer’s conduct fell below the standards expected of a senior counsel and
+              how each failure connects to specific duties in the Nova Scotia Code of Professional Conduct.
+            </p>
+
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Violation</th>
+                    <th>Evidence You Have</th>
+                    <th>Why It’s Serious</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>No written retainer agreement</td>
+                    <td>John admitted in calls and emails that no written retainer was ever signed.</td>
+                    <td>
+                      Breach of Rule 3.6-1 — failing to disclose the fee basis is professional misconduct and undermines informed
+                      consent.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Failure to disclose billing terms and disbursements for nine years</td>
+                    <td>No disclosure of percentage, HST, or responsibility for disbursements until after settlement.</td>
+                    <td>
+                      Breach of fiduciary duty and transparency obligations. A client cannot consent to a fee structure that was
+                      never explained.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Irregular trust-account handling</td>
+                    <td>$25,000 shortfall between $1,150,000 settlement and $1,125,000 shown in trust; no clear explanation.</td>
+                    <td>
+                      Potential breach of Rule 3.5 — mishandling client trust funds. Even unexplained discrepancies demand serious
+                      scrutiny.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Chronic avoidance of communication</td>
+                    <td>Repeated missed self-imposed deadlines; long periods of silence, especially after settlement.</td>
+                    <td>
+                      Breach of Rule 7.2-3 — duty of communication and courtesy. Silence at critical moments erodes trust and
+                      leaves the client unprotected.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Unreasonable and undisclosed fee demand</td>
+                    <td>Attempting to claim roughly 32% + HST plus ~$70k in disbursements without any prior agreement.</td>
+                    <td>
+                      Unconscionable billing and potential breach of professional ethics; fee appears disproportionate and
+                      exploitative.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Inadequate preparation for discovery</td>
+                    <td>Only ~3 hours of prep; contradictions not flagged; I was humiliated by defence and the case was delayed years.</td>
+                    <td>
+                      Breach of Rule 3.1 — duty of competence and diligence. Poor preparation undermined credibility and delayed
+                      resolution.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Pressure to release funds without consent</td>
+                    <td>Repeated emails requesting banking info before any signed release, invoice agreement, or fee discussion.</td>
+                    <td>
+                      Breach of Rules 3.2-1, 3.5, and 7.2-2 — failure to obtain informed consent, misuse of trust funds, and
+                      intimidation of a vulnerable client.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Exploitation of vulnerability</td>
+                    <td>
+                      Pattern of pressure during a period when I was grieving my father’s death and recovering from years of trauma.
+                    </td>
+                    <td>
+                      Breach of Rules 2.1 and 7.2-2 — failure to act with integrity and compassion; taking advantage of a vulnerable
+                      client for financial benefit.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Intentional omission of retainer and cost disclosure</td>
+                    <td>
+                      John never provided or discussed any written retainer or fee structure in nine years while presenting himself
+                      as supportive and compassionate.
+                    </td>
+                    <td>
+                      Breach of Rules 3.6.1 and 2.1 — deliberate concealment of fee terms appears designed to secure an unconstrained
+                      ability to impose excessive fees at settlement.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Chronic non-responsiveness & lack of updates</td>
+                    <td>
+                      Over nine years, only a handful of meetings, mostly initiated by me; months or years without proactive updates.
+                    </td>
+                    <td>
+                      Breach of Rules 3.1 and 7.2-3 — neglect of communication and diligence, inconsistent with the care expected of
+                      a K.C. in a serious med-mal file.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Improper attempt to release trust funds</td>
+                    <td>
+                      After Nov 4, 2025 call, John disappeared; partner and office manager emailed multiple times seeking banking info
+                      to transfer funds without any signed authorization.
+                    </td>
+                    <td>
+                      Breach of Rules 3.5 and 6.1-2 — client property may not be released or processed without explicit written consent
+                      and lawyer supervision. Raises serious oversight questions.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="tagline-strip">
+              <strong>Purpose of this grid:</strong> To show this is not just a “fee disagreement,” but a pattern of behaviour that
+              touches on competence, honesty, transparency, and trust-account governance.
+            </div>
+          </section>
+
+          <!-- Nov 3 Incident -->
+          <section id="nov3">
+            <div class="section-kicker">Why Nov 3 matters</div>
+            <h2 class="section-title">
+              The Nov 3 Incident – The Heart of the Case
+              <span>Trust</span>
+            </h2>
+            <p>
+              The single most important event in this entire fee dispute happened on <strong>November 3, 2025</strong>.
+              It shows not just negligence, but intent.
+            </p>
+            <p>
+              After we settled on October 7, I repeatedly asked for clarity on fees. I was told 35% for the first time, but no
+              documents were provided. John then went silent for almost four weeks. No breakdown, no bill, no trust statement.
+            </p>
+            <p>
+              On November 3, his assistant suddenly contacted me to request my banking information so the firm could transfer
+              <strong>$626,348.21</strong> “that day.” When I asked how they arrived at that number, she admitted she didn’t
+              know and would “go back and ask.” Only when I insisted did they tell me the figure — and even then, they said that
+              <span class="emphasis">“billing documents would follow after the transfer.”</span>
+            </p>
+            <div class="highlight-box">
+              <strong>What this means:</strong> The firm intended to move trust money first, explain their bill later. No invoice.
+              No signed authorization. No agreement on the fee. This is exactly the opposite of how trust funds must be handled in
+              Nova Scotia.
+            </div>
+            <ul class="list">
+              <li>It proves there was <strong>no plan</strong> to be transparent about fees.</li>
+              <li>It shows an intention to withdraw funds from trust without consent or a bill.</li>
+              <li>It occurred at a time when the trust ledger was already short by $25,000.</li>
+              <li>It targeted a disabled, grieving client who had just lost his father.</li>
+            </ul>
+            <p>
+              In taxation language, November 3 is not a “misunderstanding.” It is a <strong>trust-account red flag of the highest order</strong>.
+              It shows a workflow where client consent and proper disclosure were treated as optional.
+            </p>
+          </section>
+
+          <!-- Rights & Law -->
+          <section id="rights">
+            <div class="section-kicker">Your rights</div>
+            <h2 class="section-title">
+              What Clients in Nova Scotia Should Know
+              <span>Law</span>
+            </h2>
+            <p>
+              My case is personal, but the issues are systemic. If you’re a client in Nova Scotia (or anywhere in Canada),
+              you should know that lawyers do not have a blank cheque – even if your case took years and was complex.
+            </p>
+
+            <div class="fact-grid">
+              <div class="fact-card">
+                <div class="fact-label">Taxation of account</div>
+                <div class="fact-value">
+                  You can ask the court to <span>review and reduce</span> a lawyer’s bill when it is not fair or reasonable.
+                </div>
+              </div>
+              <div class="fact-card">
+                <div class="fact-label">Professional rules</div>
+                <div class="fact-value">
+                  Lawyers must be transparent about <span>fees, trust funds, and communication</span>.
+                </div>
+              </div>
+            </div>
+
+            <ul class="list">
+              <li>You have the right to a clear written retainer or contingency fee agreement.</li>
+              <li>You have the right to understand how your settlement will be divided <em>before</em> money moves.</li>
+              <li>You have the right to request detailed trust-account statements and invoices.</li>
+              <li>You have the right to seek independent legal advice about your lawyer’s bill.</li>
+              <li>You have the right to complain to the law society if you believe you were exploited.</li>
+            </ul>
+
+            <div class="tagline-strip">
+              <strong>If you survived medical malpractice, you shouldn’t have to survive legal malpractice on top of it.</strong>
+            </div>
+          </section>
+
+          <!-- NS Trust Law & Scandals -->
+          <section id="ns-trust">
+            <div class="section-kicker">Nova Scotia context</div>
+            <h2 class="section-title">
+              Why Nova Scotia Takes Trust Funds So Seriously
+              <span>NS Trust</span>
+            </h2>
+            <p>
+              My case is happening in a province that has learned the hard way what happens when lawyers treat trust accounts
+              like personal bank machines. Two high-profile scandals in particular pushed Nova Scotia to build some of the
+              strictest trust-fund oversight rules in Canada.
+            </p>
+
+            <div class="highlight-box">
+              <strong>1. The Boudrot / Boudrot-Rodgers collapse</strong><br>
+              A prominent Cape Breton lawyer, Jason&nbsp;Boudrot, admitted to misappropriating money from clients’ trust funds.
+              His firm collapsed, he was suspended and ultimately disbarred, and the Nova Scotia Barristers’ Society had to step
+              in to deal with the fallout. A related discipline decision later found that his law-partner failed to stop trust
+              withdrawals before fees were earned and allowed client money to be moved into the general account using false
+              invoices.
+            </div>
+
+            <p>
+              The message from the Society’s hearing panels was clear: taking or moving client trust funds before fees are earned
+              – or without proper documentation – is one of the most serious forms of misconduct a lawyer can commit. It goes to
+              the heart of public confidence in the profession.
+            </p>
+
+            <div class="highlight-box">
+              <strong>2. Earlier misappropriation cases & the “Pillay” prosecution</strong><br>
+              In an earlier Nova Scotia case, a lawyer was convicted of fraud involving client money, sentenced to prison, and
+              ordered to repay about $1.3 million to the Nova Scotia Barristers’ Society. The Society’s Lawyers’ Fund for Client
+              Compensation had to reimburse victims who lost money when their lawyer stole from trust. That kind of scandal is
+              exactly why the Fund exists – and why the Society treats trust violations as a public-interest emergency, not a
+              paperwork issue.
+            </div>
+
+            <p>
+              In response to these and other incidents, Nova Scotia now:
+            </p>
+            <ul class="list">
+              <li>Runs a dedicated <strong>Lawyers’ Fund for Client Compensation</strong> to reimburse people whose money was stolen from trust.</li>
+              <li>Operates a detailed <strong>trust audit and monitoring program</strong> that flags trust-account irregularities.</li>
+              <li>
+                Requires lawyers, under the <strong>Code of Professional Conduct</strong>, to report any misappropriation or
+                misapplication of trust monies – even when it involves another lawyer.
+              </li>
+            </ul>
+
+            <div class="tagline-strip">
+              <strong>Why this helps my case:</strong> When a Nova Scotia lawyer cannot explain a $25,000 gap in a trust ledger
+              and tries to move hundreds of thousands of dollars out of trust before the client approves the bill, they are
+              doing this in a province that treats trust-account abuse as a near “zero tolerance” issue.
+            </div>
+          </section>
+
+          <!-- Canada-wide fee cases -->
+          <section id="canada-fees">
+            <div class="section-kicker">Across Canada</div>
+            <h2 class="section-title">
+              When Courts Slash or Disallow Lawyers’ Fees
+              <span>Fee Cases</span>
+            </h2>
+            <p>
+              My request for a 10% all-in fee is not random. Courts across Canada have already shown they will cut or cancel
+              lawyers’ fees – even written contingency agreements – when they are not fair or reasonable.
+            </p>
+
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Case (Province)</th>
+                    <th>What Happened</th>
+                    <th>Why It Matters</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Halimi v. Certas</strong> (Ontario)</td>
+                    <td>
+                      In a personal-injury case, the lawyer’s contingency was 33.3% of the recovery. The judge said that amount
+                      was not fair or reasonable given the work and risk involved and <strong>cut the fee to 15%</strong> instead.
+                    </td>
+                    <td>
+                      Shows that even if a client signed a 33.3% agreement, courts may reduce it to around 15% when fairness,
+                      effort, and risk don’t justify the higher percentage.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>Nootchtai v. Nahwegahbow</strong> (Ontario)</td>
+                    <td>
+                      In the Robinson Huron Treaty litigation, six senior lawyers claimed about <strong>$510 million</strong> in
+                      fees (5% of a $10-billion settlement). The court held the agreement was neither fair nor reasonable in a
+                      “mega-fund” context and ordered the fees to be assessed, later <strong>slashing the fee to about $40&nbsp;million</strong>.
+                    </td>
+                    <td>
+                      Confirms that a retainer is not a lottery ticket. Even a seemingly modest percentage can be struck down if
+                      it leads to a windfall that undermines public confidence in the justice system.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>Mealey v. Godin</strong> (New Brunswick)</td>
+                    <td>
+                      The court held that even where a contingency fee agreement is valid, the judge still has a duty to decide
+                      whether the fee is <strong>fair and reasonable</strong>. The agreement does not end the analysis.
+                    </td>
+                    <td>
+                      Reinforces that in Atlantic Canada too, courts will look past the paper and examine the actual fairness of
+                      the fee – especially where vulnerable clients are involved.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><strong>Other Canadian assessments</strong></td>
+                    <td>
+                      Commentary and case law consistently show courts:
+                      <ul class="list">
+                        <li>Cutting contingency fees into the <strong>10–20% range</strong> where the original percentage is disproportionate.</li>
+                        <li>Refusing to approve retainers that don’t meet statutory form or disclosure requirements.</li>
+                        <li>Stressing that fees must be disclosed in a <strong>timely</strong> way – not at the very end when the client is exhausted.</li>
+                      </ul>
+                    </td>
+                    <td>
+                      Confirms a nationwide pattern: the test is <strong>fair, reasonable, transparent</strong> – not “whatever the
+                      lawyer feels like taking” at settlement time.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p class="footnote">
+              <strong>Take-away for my taxation:</strong> Asking to reduce a secret 32% fee to a clearly disclosed 10% – with the
+              firm absorbing its own disbursements – is firmly within what Canadian courts have already done in other cases.
+            </p>
+          </section>
+
+          <!-- Strategy: Defences vs Counter -->
+          <section id="strategy">
+            <div class="section-kicker">Strategy</div>
+            <h2 class="section-title">
+              What John Will Argue – And How It’s Answered
+              <span>Taxation Prep</span>
+            </h2>
+            <p>
+              Based on legal research and preparation, these are the strongest arguments John is likely to raise at taxation – and
+              the core responses that neutralize each one.
+            </p>
+
+            <div class="table-wrapper">
+              <table>
+                <thead>
+                  <tr>
+                    <th>John’s Likely Argument</th>
+                    <th>Your Counter at Taxation</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>“There was an implied contingency agreement based on nine years of conduct.”</td>
+                    <td>
+                      Implied agreements cannot replace clear disclosure required by NSBS Code 3.6-1. No percentage, no HST, no
+                      disbursement terms, no periodic accounts were ever given. Silence caused by a lawyer’s non-disclosure cannot
+                      be used against the client.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>“The fee is within market range; 30–35% is standard for med-mal.”</td>
+                    <td>
+                      Taxation is not about “market practice,” but reasonableness, disclosure, proportionality, and trust handling.
+                      Courts routinely reduce contingency fees (even with written agreements) to 10–20% where fairness demands it,
+                      especially with vulnerable clients and poor disclosure.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>“The client benefited from nine years of work and an excellent result.”</td>
+                    <td>
+                      A good result does not sanitize unethical billing or non-disclosure. Competence, communication, and transparency
+                      are independent duties. Success is expected in a meritorious case; it is not a license for a 40% extraction.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>“He never objected earlier, so he accepted the arrangement.”</td>
+                    <td>
+                      A client cannot object to a fee he has never seen. There were no bills, no percentages, no running disbursement
+                      totals. Courts do not treat client silence as consent when the lawyer is the one who kept the client in the dark.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>“All disbursements were necessary and impliedly authorized.”</td>
+                    <td>
+                      Necessary ≠ disclosed. No estimates, no prior warnings about $70k in costs, no running totals. Many items (e.g.
+                      $3,140 in photocopies) appear excessive. On taxation, the burden lies on the lawyer to justify every line.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>“The $25,000 is a timing or accounting issue, not a shortfall.”</td>
+                    <td>
+                      Any unexplained trust discrepancy is serious in Nova Scotia. The onus is on the lawyer to fully reconcile
+                      every cent. Changing explanations or vague answers undermine credibility and favour the client on taxation.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>“We only asked for banking info to pay him faster; there was no pressure.”</td>
+                    <td>
+                      Requesting banking details and preparing transfers before fee approval, before a bill, and before signed
+                      authorization is improper. It looks like an attempt to move funds out of trust before scrutiny. Refusing
+                      such a transfer is responsible, not unreasonable.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>“Delays were due to court, experts, COVID – not us.”</td>
+                    <td>
+                      The taxation focus is not case length but fee conduct: lack of retainer, non-disclosure, trust irregularity,
+                      and pressure tactics around settlement. Systemic delays do not justify defective billing or governance.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>“The client’s expectations are unrealistic and mathematically wrong.”</td>
+                    <td>
+                      The question is not whether I understood HST or subrogation perfectly; it’s whether the lawyer fulfilled his
+                      duty to explain them in advance. Misunderstanding that comes from lack of disclosure is the lawyer’s responsibility.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>“We acted in good faith and even discounted our fee.”</td>
+                    <td>
+                      A small voluntary discount does not cure nine years of non-disclosure, an attempted unilateral transfer,
+                      and a trust discrepancy. Good faith must be shown through conduct, not retroactive framing when challenged.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p class="footnote">
+              <strong>Core message to the Registrar:</strong> Without a written retainer, with complete non-disclosure for nine
+              years, a trust irregularity, and an attempted transfer without consent, the court should reduce the fee to the
+              lowest end of reasonableness — or disallow it in whole or in part.
+            </p>
+          </section>
+
+          <!-- Timeline -->
+          <section id="timeline">
+            <div class="section-kicker">Timeline</div>
+            <h2 class="section-title">
+              Key Dates in This Journey
+              <span>Chronology</span>
+            </h2>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-date">2016</div>
+                <div class="timeline-title">Lawyer retained</div>
+                <div class="timeline-text">
+                  I retained John&nbsp;A.&nbsp;McKiggan, K.C. to pursue a medical malpractice claim after delayed diagnosis
+                  and amputation of my right leg.
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-date">2016–2025</div>
+                <div class="timeline-title">Litigation phase</div>
+                <div class="timeline-text">
+                  Extensive work: pleadings, discovery, expert reports, case management, judicial settlement conference, and
+                  trial preparation. No bills or written fee agreement were provided during this period.
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-date">October 7, 2025</div>
+                <div class="timeline-title">$1,150,000 settlement reached</div>
+                <div class="timeline-text">
+                  I approved a global settlement of $1,150,000. Fee arrangements, disbursements, and my final net amount were
+                  not explained at the time.
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-date">November 3–4, 2025</div>
+                <div class="timeline-title">First look at the bill & trust statement</div>
+                <div class="timeline-text">
+                  After weeks of silence, I was told my “exact amount” would be $626,348.21. Only then did I receive my
+                  lawyer’s invoice and trust ledger – showing a 32%+ fee, disbursements added on top, and a $25,000 gap between
+                  the settlement amount and funds recorded in trust.
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-date">November 2025</div>
+                <div class="timeline-title">Seeking independent advice</div>
+                <div class="timeline-text">
+                  I consulted other lawyers, prepared a detailed fee dispute statement, and proposed a 10% all-in fee. I am now
+                  prepared to proceed with taxation and a professional-conduct complaint if necessary.
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Why this matters -->
+          <section>
+            <div class="section-kicker">Why this page exists</div>
+            <h2 class="section-title">
+              This Is Bigger Than One Case
+              <span>Impact</span>
+            </h2>
+            <p>
+              When a lawyer with status and reputation uses silence, pressure, and opaque accounting to maximize profit from a
+              vulnerable client, the damage goes far beyond one invoice. It erodes public trust in the legal system and
+              discourages people from seeking justice at all.
+            </p>
+            <p>
+              I am sharing my story to:
+            </p>
+            <ul class="list">
+              <li>Help other injured people understand what a fair fee looks like.</li>
+              <li>Show that you can question a lawyer’s bill without being “ungrateful.”</li>
+              <li>Encourage regulators and courts to protect clients when there is no written retainer.</li>
+              <li>Remind the profession that surviving medical negligence should not mean surviving legal exploitation.</li>
+            </ul>
+
+            <div class="highlight-box">
+              <strong>If this sounds familiar:</strong> Keep every email. Request your trust statement. Ask questions. And if
+              you’re not satisfied, know that taxation and complaints to the law society exist for a reason.
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <footer>
+        This webpage is a personal narrative by <span>Atif Rashid</span>, summarizing his understanding and experience of his
+        medical malpractice case and subsequent legal fee dispute. It is not legal advice. If you face a similar situation,
+        consult a qualified lawyer in your jurisdiction.
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
